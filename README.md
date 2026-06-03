@@ -1,0 +1,3 @@
+# Werkstattgottesdienst Thesen
+
+Geschichtlichen Hintergrund erklären Vokabeln klären: Sünde -- ist das überhaupt noch ein Thema für uns? Papst/Fegefeuer/"Geld für Sünden" -- wo suchen wir Absolution? Evangelium -- wie finden wir einen gnädigen Gott? Th…
